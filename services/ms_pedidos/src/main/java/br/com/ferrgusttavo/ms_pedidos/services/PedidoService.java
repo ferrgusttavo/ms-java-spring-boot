@@ -10,4 +10,5 @@ public interface PedidoService {
     PedidoResponseDto findById(long id);
     PedidoResponseDto save(PedidoRequestDto pedidoRequestDto);
     void cancelPedido(long id);
+    void confirmedPedido(long id);
 }

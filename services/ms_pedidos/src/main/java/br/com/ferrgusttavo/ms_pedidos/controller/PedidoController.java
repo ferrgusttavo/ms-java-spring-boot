@@ -34,8 +34,14 @@ public class PedidoController {
     }
 
     @PutMapping("/{id}/cancel")
-    public ResponseEntity<PedidoResponseDto> delete(@PathVariable("id") long id) {
+    public ResponseEntity<?> delete(@PathVariable("id") long id) {
         pedidoService.cancelPedido(id);
-        return ResponseEntity.noContent().build();
+        return ResponseEntity.ok().build();
+    }
+
+    @PutMapping("/{id}/confirmed")
+    public ResponseEntity<?> confirmarPedido(@PathVariable("id") long id) {
+        pedidoService.confirmedPedido(id);
+        return ResponseEntity.ok().build();
     }
 }

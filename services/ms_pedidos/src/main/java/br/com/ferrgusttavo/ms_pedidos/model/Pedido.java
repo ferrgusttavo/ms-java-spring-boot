@@ -8,6 +8,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 
@@ -26,6 +27,8 @@ public class Pedido {
     private LocalDateTime dataPedido;
 
     private List<Long> idProdutos;
+
+    private BigDecimal valorTotal;
 
     @Enumerated(EnumType.STRING)
     private StatusPedido statusPedido;
